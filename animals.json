@@ -1,0 +1,20 @@
+[
+{"id":"cow","name":"Cow","e":"🐮","c":"#ffd9e0","sq":"cow moo","s":[["sawtooth",[180,150,120],1.4,0,5,6,900]]},
+{"id":"dog","name":"Dog","e":"🐶","c":"#ffe7bd","sq":"dog bark","s":[["sawtooth",[500,250],0.25,0,0,0,1200],["sawtooth",[500,250],0.25,0.4,0,0,1200]]},
+{"id":"cat","name":"Cat","e":"🐱","c":"#e3d9ff","sq":"cat meow","s":[["triangle",[500,900,600],0.9,0,0,0,0]]},
+{"id":"duck","name":"Duck","e":"🦆","c":"#fff4b0","sq":"duck quack","s":[["square",[420,300],0.22,0,0,0,900],["square",[420,300],0.22,0.35,0,0,900]]},
+{"id":"sheep","name":"Sheep","e":"🐑","c":"#dff3e4","sq":"sheep bleat","s":[["sawtooth",[380,340],1.1,0,28,40,1400]]},
+{"id":"pig","name":"Pig","e":"🐷","c":"#ffd0ea","sq":"pig oink","s":[["sawtooth",[160,120,170,110],0.7,0,30,25,800]]},
+{"id":"lion","name":"Lion","e":"🦁","c":"#ffdcae","sq":"lion roar","s":[["sawtooth",[110,80,60],1.8,0,12,8,600]]},
+{"id":"rooster","name":"Rooster","e":"🐓","c":"#ffd3c4","sq":"rooster crow","s":[["sawtooth",[500,800,650,900,500],1.4,0,0,0,2000]]},
+{"id":"frog","name":"Frog","e":"🐸","c":"#cdf0c9","sq":"frog croak","s":[["square",[140,120],0.18,0,40,30,700],["square",[140,120],0.18,0.4,40,30,700]]},
+{"id":"horse","name":"Horse","e":"🐴","c":"#f3dcc4","sq":"horse neigh","s":[["sawtooth",[600,900,500,700,400],1.2,0,20,30,1800]]},
+{"id":"elephant","name":"Elephant","e":"🐘","c":"#d6e4f5","sq":"elephant trumpet","s":[["sawtooth",[250,500,300],1.3,0,0,0,1500]]},
+{"id":"owl","name":"Owl","e":"🦉","c":"#e9dcc9","sq":"owl hoot","s":[["sine",[400,350],0.5,0,0,0,0],["sine",[400,350],0.5,0.7,0,0,0]]},
+{"id":"monkey","name":"Monkey","e":"🐵","c":"#f5d5b8","sq":"monkey call","s":[["square",[700,1000,700],0.15,0,0,0,1500],["square",[700,1000,700],0.15,0.25,0,0,1500],["square",[700,1000,700],0.15,0.5,0,0,1500]]},
+{"id":"goat","name":"Goat","e":"🐐","c":"#e8efd2","sq":"goat bleat","s":[["sawtooth",[420,380],0.9,0,35,50,1400]]},
+{"id":"wolf","name":"Wolf","e":"🐺","c":"#d9dff0","sq":"wolf howl","s":[["sine",[300,700,650],2,0,6,10,0]]},
+{"id":"bee","name":"Bee","e":"🐝","c":"#fff0a8","sq":"bee buzz","s":[["sawtooth",[220,220],1.5,0,40,8,800]]},
+{"id":"turkey","name":"Turkey","e":"🦃","c":"#f7d6cc","sq":"turkey gobble","s":[["square",[300,500,300],0.12,0,0,0,900],["square",[300,500,300],0.12,0.18,0,0,900],["square",[300,500,300],0.12,0.36,0,0,900],["square",[300,500,300],0.12,0.54,0,0,900]]},
+{"id":"dolphin","name":"Dolphin","e":"🐬","c":"#cfeaf7","sq":"dolphin whistle","s":[["sine",[1500,2500,1800],0.4,0,0,0,0],["sine",[1500,2500,1800],0.4,0.55,0,0,0]]}
+]

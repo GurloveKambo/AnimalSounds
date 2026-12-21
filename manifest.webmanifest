@@ -1,0 +1,2 @@
+{"name":"Animal Friends","short_name":"Animals","description":"Tap an animal to hear it and see it up close.","start_url":"./","scope":"./","display":"standalone","orientation":"any","background_color":"#d9f0ff","theme_color":"#bfe3ff",
+"icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"icons/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}

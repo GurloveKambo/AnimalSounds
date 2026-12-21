@@ -1,0 +1,74 @@
+{
+ "cow": {
+  "photo": "media/photos/cow.jpg",
+  "sound": "media/sounds/cow.mp3"
+ },
+ "dog": {
+  "photo": "media/photos/dog.jpg",
+  "sound": "media/sounds/dog.mp3"
+ },
+ "cat": {
+  "photo": "media/photos/cat.jpg",
+  "sound": "media/sounds/cat.mp3"
+ },
+ "duck": {
+  "photo": "media/photos/duck.jpg",
+  "sound": "media/sounds/duck.mp3"
+ },
+ "sheep": {
+  "photo": "media/photos/sheep.jpg",
+  "sound": "media/sounds/sheep.mp3"
+ },
+ "pig": {
+  "photo": "media/photos/pig.jpg",
+  "sound": "media/sounds/pig.mp3"
+ },
+ "lion": {
+  "photo": "media/photos/lion.jpg",
+  "sound": "media/sounds/lion.mp3"
+ },
+ "rooster": {
+  "photo": "media/photos/rooster.jpg",
+  "sound": "media/sounds/rooster.mp3"
+ },
+ "frog": {
+  "photo": "media/photos/frog.jpg",
+  "sound": "media/sounds/frog.mp3"
+ },
+ "horse": {
+  "photo": "media/photos/horse.jpg",
+  "sound": "media/sounds/horse.mp3"
+ },
+ "elephant": {
+  "photo": "media/photos/elephant.jpg",
+  "sound": "media/sounds/elephant.mp3"
+ },
+ "owl": {
+  "photo": "media/photos/owl.jpg",
+  "sound": "media/sounds/owl.mp3"
+ },
+ "monkey": {
+  "photo": "media/photos/monkey.jpg",
+  "sound": "media/sounds/monkey.mp3"
+ },
+ "goat": {
+  "photo": "media/photos/goat.jpg",
+  "sound": "media/sounds/goat.mp3"
+ },
+ "wolf": {
+  "photo": "media/photos/wolf.jpg",
+  "sound": "media/sounds/wolf.mp3"
+ },
+ "bee": {
+  "photo": "media/photos/bee.jpg",
+  "sound": "media/sounds/bee.mp3"
+ },
+ "turkey": {
+  "photo": "media/photos/turkey.jpg",
+  "sound": "media/sounds/turkey.mp3"
+ },
+ "dolphin": {
+  "photo": "media/photos/dolphin.jpg",
+  "sound": "media/sounds/dolphin.mp3"
+ }
+}
